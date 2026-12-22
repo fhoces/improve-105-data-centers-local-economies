@@ -1,0 +1,19 @@
+Tests of the code on made-up files (MADE UP, FOR EXECUTION ONLY). Verdicts only; no numbers.
+1 coverage S_c(h) equals a brute-force count of lattice points within h km: passed
+2 log odds stay finite at shares 0 and 1 (half-cell adjustment): passed
+3 endpoints, junctions and boundary crossings on a hand-drawn case: passed
+4 A-star cost equals Dijkstra on the same grid: passed
+5 edge cost equals d (1 + 400 g^2): passed
+6 treatment Q, D and dD equal a brute-force sum; status and crypto rules applied: passed
+7 shift N and G equal a brute-force count; G = 0 in 1995: passed
+8 absorbed-effects 2SLS equals explicit dummy-variable 2SLS (coefficient and clustered s.e.): passed
+9 long-difference 2SLS with controls and state effects equals explicit 2SLS: passed
+10 planted effect inside the IV 95 percent interval and outside OLS under a planted confounder: passed
+11 small-sample and reference switches act as documented: passed
+12 the whole chain runs end to end through the command lines (share, treatment, shift, Tables 1 and 2): passed
+13 rail ends closer than the tolerance are one node, wherever they fall: passed
+14 house-price growth in Table 2 is the proportional change, with a linear implied effect: passed
+15 the balance rule can differ by row of Table 1: passed
+16 facilities left out for missing or unmatched fields are counted on stderr: passed
+17 a county listed twice in the share file is refused: passed
+17 of 17 passed

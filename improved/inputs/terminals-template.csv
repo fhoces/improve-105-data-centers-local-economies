@@ -1,0 +1,10 @@
+# The six terminal pairs of the 1855 War Department map (PDF p. 30). Coordinates are left empty on
+# purpose: they are to be read off the 1855 Map of Routes for a Pacific Railroad (Library of Congress,
+# https://www.loc.gov/item/gm70005365/), west terminal first. Decimal degrees, WGS84.
+pair,w_name,w_lat,w_lon,e_name,e_lat,e_lon
+1,Puget Sound,,,St. Paul,,
+2,Sacramento,,,Council Bluffs,,
+3,San Francisco,,,St. Joseph,,
+4,San Pedro,,,Fort Smith,,
+5,San Diego,,,Vicksburg,,
+6,San Diego,,,San Antonio,,

@@ -1,0 +1,7 @@
+__pycache__/
+*.pdf
+*.zip
+improved/test/fake/
+improved/inputs/*
+!improved/inputs/SOURCES.tsv
+!improved/inputs/terminals-template.csv

@@ -1,0 +1,55 @@
+Arithmetic checks on printed numbers of NBER WP 35194 (September 2026 revision). No data were used.
+Each line: what is checked; the printed number; the computed number; the verdict.
+
+1. The shift G_t = asinh(N_t) - asinh(N_1995), equation 16 (PDF p. 31); N_1995 = 0 because the
+   first qualifying foreign cohorts are built in 1997 (PDF p. 32).
+   G_2023 with N = 1,457 (PDF p. 31): printed 7.977 (PDF p. 32); computed 7.977; agrees
+   N_2013 implied by the printed G_2013 = 6.153 (PDF p. 32): 235.06; whole count 235 gives asinh(235) = 6.153; agrees (a whole count exists)
+
+2. Table 1, column 6 = (1 + m)^beta - 1 with the mean sample change m = 24.3 percent (PDF p. 13), and
+   column 7 = 1.1^beta - 1 (Table 1 notes: about 10 million dollars at a 100 million base, PDF p. 14).
+   Rows not on the CBP sample have their own mean change: the m that the printed column 6 implies is shown.
+   Total employment: beta 0.430; col 6 printed 9.8, at m = 24.3% computed 9.8 (agrees, range at the rounding bounds 9.77 to 9.84); implied m from 24.2 to 24.4 percent; col 7 printed 4.2, 1.1^beta computed 4.2 (asinh 100 to 110: 4.2), agrees
+   Construction employment: beta 1.389; col 6 printed 35.2, at m = 24.3% computed 35.3 (agrees, range at the rounding bounds 35.19 to 35.37); implied m from 24.2 to 24.3 percent; col 7 printed 14.2, 1.1^beta computed 14.2 (asinh 100 to 110: 14.2), agrees
+   Establishments: beta 0.258; col 6 printed 5.8, at m = 24.3% computed 5.8 (agrees, range at the rounding bounds 5.75 to 5.80); implied m from 24.2 to 24.7 percent; col 7 printed 2.5, 1.1^beta computed 2.5 (asinh 100 to 110: 2.5), agrees
+   Annual payroll: beta 0.576; col 6 printed 13.3, at m = 24.3% computed 13.3 (agrees, range at the rounding bounds 13.31 to 13.39); implied m from 24.1 to 24.3 percent; col 7 printed 5.6, 1.1^beta computed 5.6 (asinh 100 to 110: 5.6), agrees
+   Tax returns: beta 0.193; col 6 printed 4.3, at m = 24.3% computed 4.3 (other sample, range at the rounding bounds 4.27 to 4.31); implied m from 24.1 to 24.7 percent; col 7 printed 1.9, 1.1^beta computed 1.9 (asinh 100 to 110: 1.9), agrees
+   Adjusted gross income: beta 0.210; col 6 printed 4.7, at m = 24.3% computed 4.7 (other sample, range at the rounding bounds 4.65 to 4.69); implied m from 24.2 to 24.7 percent; col 7 printed 2.0, 1.1^beta computed 2.0 (asinh 100 to 110: 2.0), agrees
+   Wages and salaries: beta 0.211; col 6 printed 4.7, at m = 24.3% computed 4.7 (other sample, range at the rounding bounds 4.68 to 4.72); implied m from 24.0 to 24.6 percent; col 7 printed 2.0, 1.1^beta computed 2.0 (asinh 100 to 110: 2.0), agrees
+   House-price index: beta 0.037; col 6 printed 0.9, at m = 24.3% computed 0.8 (other sample, range at the rounding bounds 0.80 to 0.82); implied m from 25.7 to 29.1 percent; col 7 printed 0.4, 1.1^beta computed 0.4 (asinh 100 to 110: 0.4), agrees
+   Electricity-price elasticity: beta 0.042; col 6 printed 0.9, at m = 24.3% computed 0.9 (other sample, range at the rounding bounds 0.91 to 0.93); implied m from 22.3 to 25.2 percent; col 7 printed 0.4, 1.1^beta computed 0.4 (asinh 100 to 110: 0.4), agrees
+   Water withdrawals: beta 0.247; col 6 printed 4.0, at m = 24.3% computed 5.5 (other sample, range at the rounding bounds 5.50 to 5.54); implied m from 17.0 to 17.4 percent; col 7 printed 2.4, 1.1^beta computed 2.4 (asinh 100 to 110: 2.4), agrees
+
+3. Table 2, column 5 with m = 23.8 percent (PDF p. 17) and column 6 = 1.1^beta - 1. The house-price row is a
+   proportional change in percentage points (PDF pp. 18-19): its columns are beta times the change in D.
+   Total employment: beta 0.274; col 5 printed 6.0, at m = 23.8% computed 6.0 (agrees, range at the rounding bounds 6.00 to 6.05); col 6 printed 2.6, computed 2.6 (agrees)
+   Construction employment: beta 0.600; col 5 printed 13.7, at m = 23.8% computed 13.7 (agrees, range at the rounding bounds 13.63 to 13.71); col 6 printed 5.9, computed 5.9 (agrees)
+   Establishments: beta 0.226; col 5 printed 5.0, at m = 23.8% computed 4.9 (agrees, range at the rounding bounds 4.92 to 4.96); col 6 printed 2.2, computed 2.2 (agrees)
+   Annual payroll: beta 0.360; col 5 printed 8.0, at m = 23.8% computed 8.0 (agrees, range at the rounding bounds 7.96 to 8.02); col 6 printed 3.5, computed 3.5 (agrees)
+   Tax returns: beta 0.108; col 5 printed 2.3, at m = 23.8% computed 2.3 (other sample or units, range at the rounding bounds 2.32 to 2.35); col 6 printed 1.0, computed 1.0 (agrees)
+   Adjusted gross income: beta 0.231; col 5 printed 5.0, at m = 23.8% computed 5.1 (other sample or units, range at the rounding bounds 5.03 to 5.08); col 6 printed 2.2, computed 2.2 (agrees)
+   Wages and salaries: beta 0.190; col 5 printed 4.1, at m = 23.8% computed 4.1 (other sample or units, range at the rounding bounds 4.12 to 4.16); col 6 printed 1.8, computed 1.8 (agrees)
+   House-price-index growth (pp): beta 0.442; col 6 printed 4.2, 100 x beta x ln(1.1) computed 4.2 (agrees; the exponential form would give 4.3); col 5 printed 13.3 implies a mean change in D of 0.301 on this row's own sample (not checked)
+   Electricity-price elasticity: beta 0.048; col 5 printed 1.0, at m = 23.8% computed 1.0 (other sample or units, range at the rounding bounds 1.02 to 1.04); col 6 printed 0.5, computed 0.5 (agrees)
+   Public-supply withdrawals: beta 0.311; col 5 printed 6.7, at m = 23.8% computed 6.9 (other sample or units, range at the rounding bounds 6.84 to 6.89); col 6 printed 3.0, computed 3.0 (agrees)
+
+4. Sample sizes (Table 1 notes, PDF p. 14; 1,577 counties, PDF p. 13).
+   CBP, 1995 to 2023: printed 45,733; 1,577 x 29 = 45,733; agrees
+   IRS, 1995 to 2022: printed 44,154; 1,577 x 28 = 44,156; differs (not a whole multiple of 28, so this panel is not balanced)
+   Water, 2000 to 2020: printed 33,117; 1,577 x 21 = 33,117; agrees
+   House prices 41,248 / 29 = 1,422.3 and electricity 45,079 / 29 = 1,554.4: not whole numbers of counties, so
+   those panels are unbalanced or use other counties (information only).
+
+5. The printed p-value of the main output: Total employment, 0.430 / 0.180.
+   t = 2.389; normal p = 0.017; printed p 0.022 (PDF p. 14).
+   t distribution, 35 degrees of freedom: p = 0.0224
+   t distribution, 38 degrees of freedom: p = 0.0220
+   t distribution, 41 degrees of freedom: p = 0.0216
+   With the rounding of the coefficient, the s.e. and the p-value, 32 to 46 degrees of freedom fit this row; the
+   normal gives at most 0.0173 and does not.
+   Table 1 (ten rows): every printed p-value fits 36 to 42 degrees of freedom; agrees (a common value exists)
+   Table 2 (the eight rows with a conventional p-value): every printed p-value fits 34 to 41 degrees of freedom; agrees (a common value exists)
+   The code's default reference, t with (state clusters - 1) degrees of freedom, follows these values. The number of
+   state clusters is not printed for these samples.
+
+Summary: 34 of 35 checks agree.
